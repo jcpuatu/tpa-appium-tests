@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest
+.pytest_cache/
+
+# APK (binary, too large for GitHub)
+*.apk
+
+# UI dumps and debug screenshots
+ui.xml
+*.png
+
+# Generated files
+*.pdf
+NOTES.html
+generate_pdf.py
